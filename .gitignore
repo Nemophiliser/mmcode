@@ -18,5 +18,5 @@ example-*.md
 # Playwright MCP 杩愯鏃ュ織
 .playwright-mcp/
 
-# 本地 Agent 指令，不入库
+# 鏈湴 Agent 鎸囦护锛屼笉鍏ュ簱
 MMCODE.md
