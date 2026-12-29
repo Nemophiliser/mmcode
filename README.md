@@ -44,7 +44,7 @@ pip install -e .
 
 ## 配置
 
-在项目根目录创建 `.mmcode/config.yaml`（该目录已被 `.gitignore` 忽略，不会进版本库）：
+在项目根目录创建 `.mmcode/config.yaml`：
 
 ```yaml
 providers:
