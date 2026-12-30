@@ -14,7 +14,7 @@ MMCode 是一个运行在终端里的 AI 编程助手，基于 Textual 构建 TU
 | **四态权限矩阵**          | `default` / `acceptEdits` / `plan` / `bypassPermissions`，配合危险命令黑名单、路径沙箱与 YAML 规则引擎             |
 | **Skills 扩展**       | 项目级 → 用户级 → 内置三级加载，支持 `.md` 与 `skill.yaml + prompt.md` 两种格式                                    |
 | **子 Agent 与团队协作**   | Coordinator 模式下 Lead 只做调度，Worker 执行具体任务，消息经 Mailbox 投递                                         |
-| **Git Worktree 隔离** | 每个任务可开独立 worktree，改动互不污染主仓库                                                                    |
+| **Git Worktree 隔离** | 每个任务可开独立 worktree                                                                    |
 | **Hook 机制**         | session\_start / turn\_start / pre\_tool / tool\_result / file\_edit / session\_end 等事件可挂自定义逻辑 |
 | **跨会话记忆**           | 用户级与项目级两级存储，每条记忆独立 `.md` + YAML frontmatter，由 LLM 选择器召回                                        |
 | **两种交互形态**          | 交互式 TUI，以及 `-p` 非交互模式（适合脚本与 CI）；另有 `--remote` 浏览器界面                                            |
