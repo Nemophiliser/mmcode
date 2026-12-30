@@ -144,7 +144,7 @@ pip install pytest pytest-asyncio
 python -m pytest -q
 ```
 
-当前测试集约 700 个用例，覆盖 Agent 主循环、工具、权限、钩子、记忆、MCP、团队协作与 Worktree。
+当前测试集约 700 个用例，覆盖 Agent 主循环、工具、权限、Hook、记忆、MCP、团队协作与 Worktree。
 
 代码规范：commit message 用英文，变量命名用 `snake_case`。
 
