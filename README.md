@@ -131,7 +131,7 @@ mmcode/
 ├── worktree/           # Git Worktree 管理与集成
 ├── memory/             # 记忆存储、召回、沉淀
 ├── permissions/        # 权限矩阵、规则引擎、路径沙箱
-├── hooks/              # 事件钩子引擎与执行器
+├── hooks/              # Hook 引擎与执行器
 ├── context/            # 上下文压缩与恢复
 ├── commands/           # 斜杠命令与处理器
 └── prompts.py          # system prompt 构建
